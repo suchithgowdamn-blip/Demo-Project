@@ -1,3 +1,3 @@
 function showMessage() {
-  document.getElementById("message").textContent = "It works!";
+  document.getElementById("Hello! Thanks for visiting.").textContent = "It works!";
 }
